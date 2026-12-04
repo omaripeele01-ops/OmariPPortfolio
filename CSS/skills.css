@@ -1,11 +1,14 @@
-/* skills.css - page-specific styles */
+/*
+    Author: Omari Peele
+    File Name: skills.css
+    Date: 11/10/2026
+*/
 
-/* Skills Page Table Styling */
+/* Skills Section Layout */
 #skills-section {
     max-width: var(--content-width);
     margin: 0 auto;
     width: 100%;
-    box-sizing: border-box;
 }
 
 #skills-section h1 {
@@ -13,7 +16,7 @@
     font-weight: 900;
     font-size: var(--font-page-title);
     margin-bottom: 10px;
-    color: #00bcd4;
+    color: var(--accent-cyan);
 }
 
 #skills-section h2 {
@@ -27,33 +30,32 @@
 #skills-section p {
     max-width: 900px;
     margin-bottom: 30px;
-    color: #e0e0e0;
+    color: var(--text-muted);
 }
 
-/* Convert table elements into block/grid containers */
+/* Table Header Banner */
 .skills-grid-table,
 .skills-grid-table thead,
 .skills-grid-table thead tr,
 .skills-grid-table thead th {
     display: block;
     width: 100%;
-    box-sizing: border-box;
 }
 
 .skills-grid-table thead th {
     background-color: #000000;
-    color: #00bcd4;
+    color: var(--accent-cyan);
     font-family: 'Inter', sans-serif;
     font-size: 1.45rem;
     padding: 20px;
     border-radius: 8px;
-    border: 1px solid #333333;
+    border: 1px solid var(--border-dark);
     margin-bottom: 28px;
     text-align: center;
     box-shadow: var(--card-shadow);
 }
 
-/* 2x2 Grid for the 4 Category Rows */
+/* 2x2 Discipline Card Grid */
 .skills-grid-table tbody {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -61,7 +63,6 @@
     width: 100%;
 }
 
-/* Individual Category Square */
 .skills-grid-table tbody tr {
     display: flex;
     flex-direction: column;
@@ -69,58 +70,61 @@
     text-align: left;
     padding: var(--card-padding);
     border-radius: 8px;
-    border: 1px solid #333333;
+    border: 1px solid var(--border-dark);
     box-shadow: var(--card-shadow);
     min-height: 360px;
-    box-sizing: border-box;
     transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .skills-grid-table tbody tr:hover {
     transform: translateY(-4px);
-    border-color: #00bcd4;
+    border-color: var(--accent-cyan);
     box-shadow: 0 14px 28px rgba(0, 0, 0, 0.65), 0 8px 20px rgba(1, 52, 17, 0.9);
 }
 
-/* Alternating Row Colors using nth-of-type() */
+/* Alternating Row Shades */
 .skills-grid-table tbody tr:nth-of-type(odd) {
-    background-color: #1e1e1e;
+    background-color: var(--surface-dark);
 }
 
 .skills-grid-table tbody tr:nth-of-type(even) {
-    background-color: #262626;
+    background-color: var(--surface-alt);
 }
 
-/* Category Title inside each Square */
+/* Card Titles & Skill Items */
 .skills-grid-table tbody th {
     display: block;
     font-family: 'Inter', sans-serif;
     font-weight: 900;
     font-size: var(--font-card-title);
-    color: #00bcd4;
+    color: var(--accent-cyan);
     padding-bottom: 12px;
     margin-bottom: 16px;
-    border-bottom: 2px solid #00bcd4;
+    border-bottom: 2px solid var(--accent-cyan);
 }
 
-/* Detailed Skill Items listed vertically inside each Square */
 .skills-grid-table tbody td {
     display: list-item;
     list-style-type: disc;
     list-style-position: inside;
     padding: 10px 0;
-    color: #e0e0e0;
+    color: var(--text-muted);
     font-size: 1.05rem;
     line-height: 1.5;
 }
 
 .skills-grid-table tbody td strong {
-    color: #ffffff;
+    color: var(--text-light);
 }
 
 /* Mobile Media Query */
 @media (max-width: 768px) {
     .skills-grid-table tbody {
         grid-template-columns: 1fr;
+    }
+
+    .skills-grid-table tbody tr {
+        min-height: auto;
+        padding: 28px;
     }
 }

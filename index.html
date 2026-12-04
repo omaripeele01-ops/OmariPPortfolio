@@ -16,12 +16,13 @@
 
 <body>
 
+    <!-- Header & Navigation -->
     <header>
         <p class="site-title">Omari's Web Design Portfolio</p>
         <a href="index.html" class="header-logo-link" aria-label="Home">
             <img src="Assets/images/favicon_white.png" alt="Omari Peele Logo" class="header-logo">
         </a>
-        <button class="hamburger-btn" id="hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+        <button type="button" class="hamburger-btn" id="hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
             &#9776;
         </button>
         <nav>
@@ -36,18 +37,19 @@
     </header>
 
     <main>
-        <!-- Hero Section with Background Overlay -->
+        <!-- Hero Section -->
         <section id="hero">
             <div class="hero-content">
-                <h2>Welcome to My Portfolio</h2>
+                <h1>Welcome to My Portfolio</h1>
                 <p>Hello! I am Omari Peele, a dedicated web development and design student. I specialize in building responsive, user-friendly web interfaces and digital solutions.</p>
             </div>
         </section>
 
-        <!-- Embedded Audio Section-->
+        <!-- Embedded Audio Section -->
         <div id="audio-section">
             <audio controls autoplay>
                 <source src="Assets/audio/free_lofi_HipHop.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
             </audio>
         </div>
 
@@ -63,7 +65,7 @@
             </div>
         </div>
 
-        <!-- Bio Section with Blazer Picture -->
+        <!-- Bio Section -->
         <section id="bio">
             <div class="bio-container">
                 <img src="Assets/images/BlazerPic_Small.png" alt="Omari Peele" class="bio-img">
@@ -85,7 +87,7 @@
             <h2>Projects Preview</h2>
             <div class="projects-grid">
 
-                <!-- Project 1 Link -->
+                <!-- Videography Card -->
                 <a href="projects.html" class="project-card">
                     <img src="Assets/images/videography.jpg" alt="Videography">
                     <div class="project-overlay">
@@ -94,7 +96,7 @@
                     </div>
                 </a>
 
-                <!-- Project 2 Link -->
+                <!-- Graphic Design Card -->
                 <a href="projects.html" class="project-card">
                     <img src="Assets/images/graphicdesign.jpg" alt="Graphic Design">
                     <div class="project-overlay">
@@ -103,7 +105,7 @@
                     </div>
                 </a>
 
-                <!-- Project 3 Link -->
+                <!-- Web Development Card -->
                 <a href="projects.html" class="project-card">
                     <img src="Assets/images/webdesign.jpg" alt="Web Development">
                     <div class="project-overlay">
@@ -115,6 +117,7 @@
         </section>
     </main>
 
+    <!-- Footer -->
     <footer>
         <p>&copy; 2026 Omari Peele. All Rights Reserved.</p>
     </footer>
