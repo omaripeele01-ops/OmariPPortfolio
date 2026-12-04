@@ -1,7 +1,7 @@
 /*
 Author: Omari Peele
 File Name: script.js
-Date: 12/01/2026
+Date: 11/10/2026
 */
 
 document.addEventListener("DOMContentLoaded", function () {
